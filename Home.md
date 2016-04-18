@@ -1,4 +1,6 @@
-# Caucus manager is software to manage presidential caucuses like the democratic precinct and legislative district caucuses held in Washington state in 2016.
+# Caucus manager 
+
+Software to manage presidential caucuses like the democratic precinct and legislative district caucuses held in Washington state in 2016.
 
 ## Goals for the first version:
 
