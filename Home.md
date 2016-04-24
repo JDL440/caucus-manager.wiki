@@ -6,10 +6,10 @@ Software to manage presidential caucuses like the democratic precinct and legisl
 
 ### General goals
 * Simplicity of design and ease of use
-* Supports disconnected/offline use and easy central reconciliation
 * Uses open source technology for free/low cost of use
+* Setup and run on a private local network with minimum administration or overhead
 
-### Precinct Caucus manager
+### Precinct Caucus Manager
 * Allow data entry of voter information
 * Supports capturing initial and final presidential preference
 * Automatically calculates number of delegates won by each candidate (requires precinct to enter number of total delegates elected)
