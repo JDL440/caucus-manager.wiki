@@ -8,6 +8,8 @@ Software to manage presidential caucuses like the democratic precinct and legisl
 * Simplicity of design and ease of use
 * Uses open source technology for free/low cost of use
 * Setup and run on a private local network with minimum administration or overhead
+* Export of data to CSV file
+* Import of data from CSV for setup
 
 ### Precinct Caucus Manager
 * Allow data entry of voter information
