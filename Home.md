@@ -17,7 +17,7 @@ Software to manage presidential caucuses like the democratic precinct and legisl
 * Automatically calculates number of delegates won by each candidate (requires precinct to enter number of total delegates elected)
 * Allows marking voters as elected delegates or alternates (alternates include number)
 
-### Legislative Caucus Manager
+### Legislative District Caucus Manager
 * Consolidates delegate and alternate data from precinct caucus manager
 * Handles sign-in of delegates and alternates (must be fast and able to be distributed accross multiple sign in stations)
 * Produces preliminary credentials report of total signed in delegates and alternates by candidate and congressional district
@@ -27,5 +27,5 @@ Software to manage presidential caucuses like the democratic precinct and legisl
 * Allows marking LD delegates as elected CD delegates and alternates
 * Produces affirmative action report
 
-### Congressional Caucus manager
+### Congressional District Caucus manager
 * Similar to LD caucus manager?
