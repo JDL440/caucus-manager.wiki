@@ -23,9 +23,10 @@ Software to manage presidential caucuses like the democratic precinct and legisl
 * Produces preliminary credentials report of total signed in delegates and alternates by candidate and congressional district
 * Produces a report of signed in alternates that are eligible to replace a missing delegate and tracks the replacement of delegate by an alternate (Multi-step process, first by precinct, then congressional district, then all)
 * Produces final credentials report of total signed in delegates by candidate and congressional district and breakdown of congressional delegates awarded by district and candidate.
-* (lower priority) Facilitates in tallying of CD delegate votes 
+* (lower priority) Facilitates in voting/tallying of CD delegate votes - by CD and candidate
 * Allows marking LD delegates as elected CD delegates and alternates
 * Produces affirmative action report
 
 ### Congressional District Caucus manager
-* Similar to LD caucus manager?
+* Same functionality as LD caucus manager
+* Facilitates voting/tallying of votes for presidential electors and national delegates
